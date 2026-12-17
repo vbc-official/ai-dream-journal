@@ -1,0 +1,18 @@
+{
+  "name": "ai-dream-journal",
+  "displayName": "AI Dream Journal - Log dreams into structured motif entries, emotional themes, recurring pattern trackers, and reflective prompts | Ghi chép và phân tích nhật ký giấc mơ theo biểu tượng, cảm xúc và chu kỳ lặp lại",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-dream-journal",
+  "homepage": "https://github.com/vbc-official/ai-dream-journal",
+  "description": "Log dreams into structured motif entries, emotional themes, recurring pattern trackers, and reflective prompts. Ghi chép và phân tích nhật ký giấc mơ theo biểu tượng, cảm xúc và chu kỳ lặp lại. Target: Journalers, Creative Writers / Người viết nhật ký, Sáng tạo.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Ghi chép giấc mơ có cấu trúc (Structured Dream Logging): Khi người dùng vừa tỉnh dậy và kể lại một giấc mơ lộn xộn, cần sắp xếp thành bản ghi rõ ràng, dễ lưu trữ",
+    "Nhận diện biểu tượng & cảm xúc (Motif & Emotional Tone Tagging): Khi người dùng muốn gắn thẻ các hình ảnh, nhân vật, bối cảnh và sắc thái cảm xúc xuất hiện trong mơ",
+    "Theo dõi chu kỳ lặp lại (Recurring Pattern Tracking): Khi người dùng nhận thấy mình hay mơ cùng một địa điểm, hành động hoặc cảm giác và muốn đối chiếu theo thời gian"
+  ]
+}
