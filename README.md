@@ -55,6 +55,14 @@ Copy `skills/ai-dream-journal/` into `~/.gemini/config/skills/`, `~/.claude/skil
 - *"Nhận diện biểu tượng & cảm xúc (Motif & Emotional Tone Tagging): Khi người dùng muốn gắn thẻ các hình ảnh, nhân vật, bối cảnh và sắc thái cảm xúc xuất hiện trong mơ"*
 - *"Theo dõi chu kỳ lặp lại (Recurring Pattern Tracking): Khi người dùng nhận thấy mình hay mơ cùng một địa điểm, hành động hoặc cảm giác và muốn đối chiếu theo thời gian"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Log dreams into structured motif entries, emotional themes, recurring pattern trackers, and reflective prompts
+- **Target Audience:** Journalers, Creative Writers
+- **Operating Manual:** See [skills/ai-dream-journal/SKILL.md](./skills/ai-dream-journal/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-dream-journal to log dreams into structured motif entries, emotional themes, recurring pattern trackers, and reflective prompts."*
+
 ---
 
 ## License / Giấy phép
