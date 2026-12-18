@@ -1,12 +1,7 @@
 ---
 name: ai-dream-journal
-description: "Log dreams into structured motif entries, emotional themes, recurring pattern trackers, and reflective prompts. | Ghi chép và phân tích nhật ký giấc mơ theo biểu tượng, cảm xúc và chu kỳ lặp lại."
-metadata:
-  title: "AI Dream Journal"
-  group: "Global Bilingual"
-  target_users: "Journalers, Creative Writers / Người viết nhật ký, Sáng tạo"
-  menu_categories: ["Lifestyle", "Writing"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Dream Journal: Log dreams into structured motif entries, emotional themes, recurring pattern trackers, and reflective prompts. | Ghi chép và phân tích nhật ký giấc mơ theo biểu tượng, cảm xúc và chu kỳ lặp lại.
 ---
 
 # AI Dream Journal
